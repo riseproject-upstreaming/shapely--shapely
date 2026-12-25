@@ -181,12 +181,6 @@ jobs:
           - os: windows-11-arm
             arch: ARM64
             msvc_arch: ARM64
-          - os: macos-15-intel
-            arch: x86_64
-            cmake_osx_architectures: x86_64
-          - os: macos-15
-            arch: arm64
-            cmake_osx_architectures: arm64
 
     steps:
       - name: Checkout source

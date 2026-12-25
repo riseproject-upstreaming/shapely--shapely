@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         geos: [3.11.5, 3.12.3, 3.13.1, 3.14.1, 3.15.0, main]
         include:
           # 2022
@@ -47,11 +47,6 @@ jobs:
             python: "3.14t"
             geos: 3.13.1
             numpy: 2.5.3
-          # apple x86_64 (Intel)
-          - os: macos-15-intel
-            python: "3.14"
-            geos: 3.14.1
-            numpy: 2.3.5
           # dev (no numpy version to indicate installing nightly cython and numpy)
           - python: "3.14"
             geos: main
